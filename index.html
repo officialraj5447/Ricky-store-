@@ -6,22 +6,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>ARYAN BOSS — Official Telegram Community</title>
+<meta name="description" content="Join ARYAN BOSS Official Telegram Community.">
 
-<!-- META PIXEL CODE -->
+<!-- META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];
+t=b.createElement(e);t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 
 fbq('init', '1432716458939507');
 fbq('track', 'PageView');
+
+function trackTelegramClick() {
+    if (typeof fbq === 'function') {
+        fbq('trackCustom', 'JoinTelegramClick');
+    }
+}
 </script>
-<!-- END META PIXEL CODE -->
+<!-- END META PIXEL -->
 
 <style>
 * {
@@ -179,32 +190,6 @@ h1 span {
     box-shadow: 0 0 50px #b84aff;
 }
 
-.ads {
-    margin-top: 35px;
-    width: 100%;
-    max-width: 610px;
-    padding: 17px;
-    border: 1px solid #493254;
-    border-radius: 40px;
-    background: rgba(255,255,255,0.03);
-    color: #aaa0b5;
-    font-size: 14px;
-}
-
-.ads strong {
-    color: #d39aff;
-    background: #321943;
-    padding: 8px 13px;
-    border-radius: 10px;
-    margin-right: 7px;
-}
-
-.ads a {
-    color: #eee0ff;
-    font-weight: bold;
-    text-decoration: none;
-}
-
 .privacy {
     max-width: 710px;
     margin-top: 38px;
@@ -252,11 +237,6 @@ h1 span {
         font-size: 16px;
         padding: 21px 10px;
     }
-
-    .ads {
-        font-size: 12px;
-        line-height: 2.2;
-    }
 }
 </style>
 </head>
@@ -300,24 +280,19 @@ src="https://www.facebook.com/tr?id=1432716458939507&ev=PageView&noscript=1"/>
         </div>
     </div>
 
-<a class="join-btn"
-href="https://t.me/+R1B4hRP8GNRlODVl"
-target="_blank"
-rel="noopener noreferrer"
-onclick="if(typeof fbq==='function'){
-fbq('track','Subscribe');
-fbq('track','Lead');
-fbq('trackCustom','JoinTelegramClick');
-}">
-➤ JOIN TELEGRAM FREE
-</a>
+    <a class="join-btn"
+       href="https://t.me/+R1B4hRP8GNRlODVl"
+       target="_blank"
+       rel="noopener noreferrer"
+       onclick="trackTelegramClick()">
+       ➤ JOIN TELEGRAM FREE
+    </a>
 
     <p class="privacy">
         Privacy: This page uses Meta Pixel to measure visits
-        (PageView) and clicks on the Telegram join button
-        (JoinTelegramClick) for advertising analytics.
-        A click event does not confirm a Telegram subscription.
-        Browser and Meta settings may provide tracking controls.
+        (PageView) and Telegram button clicks
+        (JoinTelegramClick). A click does not confirm
+        a Telegram subscription.
     </p>
 
     <div class="footer">
