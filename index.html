@@ -8,7 +8,7 @@
 <title>ARYAN BOSS — Official Telegram Community</title>
 <meta name="description" content="Join ARYAN BOSS Official Telegram Community.">
 
-<!-- Meta Pixel Code -->
+<!-- META PIXEL CODE -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -18,13 +18,22 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
+
 fbq('init', '1027476293741801');
 fbq('track', 'PageView');
+
+// TELEGRAM CLICK TRACKING
+function trackTelegramClick() {
+    fbq('trackCustom', 'JoinTelegramClick');
+    fbq('track', 'Lead');
+}
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1027476293741801&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1027476293741801&ev=PageView&noscript=1"/>
+</noscript>
+<!-- END META PIXEL CODE -->
 
 <style>
 * {
@@ -235,12 +244,6 @@ h1 span {
 
 <body>
 
-<!-- META PIXEL NOSCRIPT -->
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1432716458939507&ev=PageView&noscript=1"/>
-</noscript>
-
 <div class="background-shape shape1"></div>
 <div class="background-shape shape2"></div>
 <div class="background-shape shape3"></div>
@@ -283,7 +286,7 @@ src="https://www.facebook.com/tr?id=1432716458939507&ev=PageView&noscript=1"/>
     <p class="privacy">
         Privacy: This page uses Meta Pixel to measure visits
         (PageView) and Telegram button clicks
-        (JoinTelegramClick). A click does not confirm
+        (JoinTelegramClick and Lead). A click does not confirm
         a Telegram subscription.
     </p>
 
