@@ -8,7 +8,7 @@
 <title>ARYAN BOSS — Official Telegram Community</title>
 <meta name="description" content="Join ARYAN BOSS Official Telegram Community.">
 
-<!-- META PIXEL CODE -->
+<!-- META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -22,10 +22,13 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 fbq('init', '1027476293741801');
 fbq('track', 'PageView');
 
-// TELEGRAM CLICK TRACKING
+let telegramClickSent = false;
+
 function trackTelegramClick() {
+    if (telegramClickSent) return;
+    telegramClickSent = true;
+
     fbq('trackCustom', 'JoinTelegramClick');
-    fbq('track', 'Lead');
 }
 </script>
 
@@ -33,7 +36,6 @@ function trackTelegramClick() {
 <img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1027476293741801&ev=PageView&noscript=1"/>
 </noscript>
-<!-- END META PIXEL CODE -->
 
 <style>
 * {
@@ -103,8 +105,7 @@ body {
     justify-content: center;
     align-items: center;
     border: 5px solid #b54cff;
-    box-shadow: 0 0 15px #a638ff,
-                0 0 35px #a638ff,
+    box-shadow: 0 0 15px #a638ff, 0 0 35px #a638ff,
                 inset 0 0 25px #8d2bdb;
     margin-bottom: 48px;
     animation: glow 2s infinite alternate;
@@ -262,17 +263,9 @@ h1 span {
     </p>
 
     <div class="features">
-        <div class="feature">
-            <span>ϟ</span> DAILY POSTS
-        </div>
-
-        <div class="feature">
-            <span>♧</span> GROWING COMMUNITY
-        </div>
-
-        <div class="feature">
-            <span>☆</span> EXCLUSIVE CONTENT
-        </div>
+        <div class="feature"><span>ϟ</span> DAILY POSTS</div>
+        <div class="feature"><span>♧</span> GROWING COMMUNITY</div>
+        <div class="feature"><span>☆</span> EXCLUSIVE CONTENT</div>
     </div>
 
     <a class="join-btn"
@@ -284,10 +277,8 @@ h1 span {
     </a>
 
     <p class="privacy">
-        Privacy: This page uses Meta Pixel to measure visits
-        (PageView) and Telegram button clicks
-        (JoinTelegramClick and Lead). A click does not confirm
-        a Telegram subscription.
+        This page measures visits and Telegram button clicks.
+        A click does not confirm a Telegram subscription.
     </p>
 
     <div class="footer">
