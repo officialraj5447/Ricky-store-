@@ -273,13 +273,15 @@ h1 span {
         <div class="feature"><span>☆</span> EXCLUSIVE CONTENT</div>
     </div>
 
-    <a class="join-btn"
-       href="https://t.me/+R1B4hRP8GNRlODVl"
-       target="_blank"
-       rel="noopener noreferrer"
-       onclick="trackTelegramClick()">
-       ➤ JOIN TELEGRAM FREE
-    </a>
+    <a href="https://t.me/+R1B4hRP8GNRlODVl"
+target="_blank"
+onclick="
+if(typeof fbq === 'function'){
+fbq('track', 'Lead');
+fbq('trackCustom', 'JoinTelegramClick');
+}">
+➤ JOIN TELEGRAM FREE
+</a>
 
     <p class="privacy">
         This page measures visits and Telegram button clicks.
