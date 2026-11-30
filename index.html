@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -33,7 +33,10 @@ function trackTelegramClick() {
 
     telegramClickSent = true;
 
-    fbq('trackCustom', 'JoinTelegramClick');
+    if (typeof fbq === 'function') {
+        fbq('track', 'Lead');
+        fbq('trackCustom', 'JoinTelegramClick');
+    }
 }
 </script>
 
@@ -176,25 +179,45 @@ h1 span {
     font-size: 17px;
 }
 
+/* TELEGRAM JOIN BUTTON */
 .join-btn {
     width: 100%;
     max-width: 520px;
     padding: 23px 15px;
-    border-radius: 50px;
+    border-radius: 12px;
     text-decoration: none;
-    color: #160a20;
-    font-size: 19px;
+    color: #190d29 !important;
+    font-size: 21px;
     font-weight: 900;
     letter-spacing: 1px;
-    background: linear-gradient(100deg, #a83cff, #d47aff);
-    box-shadow: 0 0 35px rgba(183,64,255,0.4);
+    background: linear-gradient(100deg, #9845f5, #c77cff);
+    border: 4px solid #38d9ff;
+    box-shadow:
+        0 0 15px #a83cff,
+        0 0 30px rgba(56,217,255,0.7),
+        0 0 45px rgba(168,60,255,0.5);
     transition: 0.3s;
     display: inline-block;
+    animation: buttonGlow 1.5s infinite alternate;
+}
+
+@keyframes buttonGlow {
+    from {
+        box-shadow:
+            0 0 12px #a83cff,
+            0 0 20px rgba(56,217,255,0.5);
+    }
+    to {
+        box-shadow:
+            0 0 25px #b84aff,
+            0 0 40px #38d9ff,
+            0 0 55px #a83cff;
+    }
 }
 
 .join-btn:hover {
     transform: scale(1.04);
-    box-shadow: 0 0 50px #b84aff;
+    background: linear-gradient(100deg, #b45cff, #df9aff);
 }
 
 .privacy {
@@ -241,7 +264,7 @@ h1 span {
     }
 
     .join-btn {
-        font-size: 16px;
+        font-size: 17px;
         padding: 21px 10px;
     }
 }
@@ -273,15 +296,14 @@ h1 span {
         <div class="feature"><span>☆</span> EXCLUSIVE CONTENT</div>
     </div>
 
-    <a href="https://t.me/+R1B4hRP8GNRlODVl"
-target="_blank"
-onclick="
-if(typeof fbq === 'function'){
-fbq('track', 'Lead');
-fbq('trackCustom', 'JoinTelegramClick');
-}">
-➤ JOIN TELEGRAM FREE
-</a>
+    <!-- TELEGRAM BUTTON -->
+    <a class="join-btn"
+       href="https://t.me/+R1B4hRP8GNRlODVl"
+       target="_blank"
+       rel="noopener noreferrer"
+       onclick="trackTelegramClick()">
+       ➤ JOIN TELEGRAM FREE
+    </a>
 
     <p class="privacy">
         This page measures visits and Telegram button clicks.
@@ -296,3 +318,4 @@ fbq('trackCustom', 'JoinTelegramClick');
 
 </body>
 </html>
+```
